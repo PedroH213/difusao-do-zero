@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Difusão do Zero</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">LABORATÓRIO DE DIFUSÃO · 2D</p>
+    <h1>Do ruído à espiral</h1>
+    <p>Explore a geração de pontos e compare dois calendários de ruído em uma rede neural feita com NumPy.</p>
+  </header>
+  <section class="controls" aria-label="Controles da geração">
+    <label>Calendário <select id="schedule"><option value="linear">Linear</option><option value="cosine">Cosseno</option></select></label>
+    <label>Semente <select id="seed"><option>0</option><option>1</option><option>2</option></select></label>
+    <label>Época <select id="epoch"></select></label>
+    <button id="play" type="button">▶ Reproduzir</button>
+    <label class="slider">Passo de geração <output id="stepLabel">0 / 100</output>
+      <input id="step" type="range" min="0" max="100" value="0">
+    </label>
+  </section>
+  <section class="plots">
+    <article><h2>Geração reversa</h2><p>Do ruído inicial à amostra produzida.</p><canvas id="generated" aria-label="Pontos gerados"></canvas></article>
+    <article><h2>Dados reais</h2><p>A espiral usada como referência.</p><canvas id="real" aria-label="Espiral real"></canvas></article>
+  </section>
+  <section class="plots">
+    <article><h2>Erro de treino</h2><p>Erro quadrático médio por época.</p><canvas id="loss" aria-label="Gráfico de erro"></canvas></article>
+    <article><h2>Distância de Chamfer</h2><p>Média por calendário nas três sementes.</p><div id="results"></div></article>
+  </section>
+  <section><h2>Adição de ruído</h2><p>Veja a mesma espiral sendo corrompida pelo calendário selecionado.</p>
+    <canvas id="noise" aria-label="Espiral com ruído"></canvas>
+    <label class="slider">Passo direto <output id="noiseLabel">0</output><input id="noiseStep" type="range" min="0" max="99" value="0"></label>
+  </section>
+  <p id="status" role="status">Carregando dados…</p>
+  <footer>NumPy · 100 passos · HTML, CSS e JavaScript</footer>
+</main>
+</body>
+</html>

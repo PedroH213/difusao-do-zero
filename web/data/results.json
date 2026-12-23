@@ -1,0 +1,32 @@
+[
+  {
+    "schedule": "linear",
+    "seed": 0,
+    "chamfer": 0.015419854782521725
+  },
+  {
+    "schedule": "linear",
+    "seed": 1,
+    "chamfer": 0.01547636790201068
+  },
+  {
+    "schedule": "linear",
+    "seed": 2,
+    "chamfer": 0.016314595006406307
+  },
+  {
+    "schedule": "cosine",
+    "seed": 0,
+    "chamfer": 0.01037653861567378
+  },
+  {
+    "schedule": "cosine",
+    "seed": 1,
+    "chamfer": 0.010513391811400652
+  },
+  {
+    "schedule": "cosine",
+    "seed": 2,
+    "chamfer": 0.009940436575561762
+  }
+]
